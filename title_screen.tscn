@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://byrgdqg8ln0wv"]
+
+[ext_resource type="Script" uid="uid://ddiyt8sjnlmaa" path="res://TitleScreen.gd" id="1_v6p8y"]
+
+[node name="TitleScreen" type="Control" unique_id=1618542265]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v6p8y")
+
+[node name="StartButton" type="Button" parent="." unique_id=1573297621]
+layout_mode = 0
+offset_left = 400.0
+offset_top = 150.0
+offset_right = 591.0
+offset_bottom = 198.0
+text = "yes bro i wanna gamble"
